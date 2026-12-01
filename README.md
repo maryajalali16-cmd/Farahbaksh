@@ -1,13 +1,11 @@
 # Farahbaksh — PDF to Markdown
 
-Source: `pages-112-135.pdf` (24 scanned PDF pages; printed pages 95–118).
+نسخه Markdown فارسی از فایل اسکن‌شده `pages-112-135.pdf` (۲۴ صفحه PDF، صفحات چاپی ۹۵ تا ۱۱۸).
 
-## Repository status
+## فایل‌ها
+- [سند کامل — فهرست و پیوند به ۸ بخش](document.md)
+- [گزارش استخراج و کنترل کیفیت](extraction-report.md)
+- متن سند در فایل‌های `document/part-01.md` تا `document/part-08.md` قرار دارد؛ هر بخش شامل سه صفحه PDF است.
+- تصاویر نمودارها در پوشه `assets/` قرار دارند.
 
-- [Extraction and QA report](extraction-report.md) — uploaded.
-- `document.md` — full local conversion exists, but has **not yet been uploaded**.
-- `assets/` — three extracted diagrams exist in the local output package, but have **not yet been uploaded**.
-
-**Verification status:** `VERIFIED_WITH_WARNINGS`. Persian OCR has known uncertainties; see the report.
-
-The repository is not yet a complete delivery. The Markdown body and original diagram files still need to be transferred.
+**وضعیت OCR:** `VERIFIED_WITH_WARNINGS` — متن از OCR فارسی استخراج شده و نیازمند بازبینی انسانی واژه‌به‌واژه است.
