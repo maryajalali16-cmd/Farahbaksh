@@ -1,9 +1,10 @@
-# Farahbaksh — PDF to Markdown output
+# Farahbaksh — PDF to Markdown
 
-This repository contains the OCR-based Markdown conversion of `pages-112-135.pdf`.
+This repository contains the OCR conversion of `pages-112-135.pdf` (24 scanned pages; printed pages 95–118).
 
-- [Converted document](document.md)
-- [Extraction and QA report](extraction-report.md)
-- Visual assets are organized under `assets/`.
+## Output
+- `document.md` — source-faithful Markdown transcription
+- `extraction-report.md` — extraction statistics, limitations, and QA status
+- `assets/` — extracted diagrams
 
-Status: `VERIFIED_WITH_WARNINGS`. The PDF is scanned; Persian OCR may contain recognition errors and requires human proofreading.
+**Verification status:** `VERIFIED_WITH_WARNINGS`. Persian OCR has known uncertainties; see the extraction report before relying on exact wording.
